@@ -14,7 +14,6 @@ import {
   Spinner,
 } from "@nextui-org/react";
 import { useLocation, Link, useNavigate } from "react-router-dom";
-import { AcmeIcon } from "./sidebar/AcmeIcon";
 import { DoctorService } from "../services/OfflineServices";
 import { Download, MapPin, RefreshCw } from "lucide-react";
 import { storageService } from "../services/StorageServiceFallback";
@@ -251,9 +250,11 @@ export default function AppNavbar() {
               size="md"
             />
           ) : (
-            <div className="bg-emerald-500 text-white rounded-full p-2">
-              <AcmeIcon className="text-white" />
-            </div>
+            <img
+              src={`${import.meta.env.BASE_URL}corioli-app-icon.svg`}
+              alt=""
+              className="w-10 h-10 flex-shrink-0"
+            />
           )}
           <span className="ml-3 font-bold text-lg md:block">Corioli</span>
         </NavbarBrand>
